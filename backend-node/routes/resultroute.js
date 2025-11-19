@@ -277,6 +277,7 @@ router.get("/:id", async (req, res) => {
       recommended: `Route ${best.id}`,
     };
     // console.log(start,end,vehicle , output , finalRoutes);
+  
     
     /* -------------------------
        FINAL RENDER

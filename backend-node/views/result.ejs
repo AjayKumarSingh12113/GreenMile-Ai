@@ -153,7 +153,7 @@
         <ul>
           <% if (Array.isArray(routes) && routes.length) { routes.forEach(function(r){ %>
             <li>
-              <b>Route <%= r.id %></b> — Energy: <%= r.battery_usage_percent %>% | Distance: <%= r.distance_km %> km |
+              <b>Route <%= r.id %></b> — Energy: <%= Number(r.battery_usage_percent).toFixed(2) %>% | Distance: <%= r.distance_km %> km |
               Time: <%= r.duration_min ? (Math.floor(r.duration_min/60) + 'h ' + (r.duration_min%60) + 'm') : 'N/A' %> |
               Chargers: <%= (r.charging_stations || []).map(c => c.name).join(', ') %>
             </li>
